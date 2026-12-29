@@ -53,6 +53,12 @@ public final class Describe implements Callable<Integer> {
     /** Headers to write. */
     private static final String HEADERS = "column\tname\ttype";
 
+    /**
+     * Creates a command to list Parquet column names and types as reported by DuckDB.
+     */
+    public Describe() {
+    }
+
     @Override
     public Integer call() throws Exception {
 

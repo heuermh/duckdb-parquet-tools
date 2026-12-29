@@ -48,6 +48,12 @@ public final class Create implements Callable<Integer> {
     /** Copy SQL statement. */
     private static final String COPY_SQL = "COPY records TO '%s' (FORMAT 'PARQUET', CODEC '%s')";
 
+    /**
+     * Creates a command to run SQL and export the resulting {@code records} table to Parquet.
+     */
+    public Create() {
+    }
+
     @Override
     public Integer call() throws Exception {
 

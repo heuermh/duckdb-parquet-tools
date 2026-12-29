@@ -50,6 +50,12 @@ public final class Meta implements Callable<Integer> {
     /** Meta SQL query. */
     private static final String META_SQL = "SELECT * from parquet_metadata('%s')";
 
+    /**
+     * Creates a command to print Parquet column chunk metadata.
+     */
+    public Meta() {
+    }
+
     @Override
     public Integer call() throws Exception {
 

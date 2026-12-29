@@ -52,6 +52,12 @@ public final class Dbml implements Callable<Integer> {
     /** Describe SQL query. */
     private static final String DESCRIBE_SQL = "SELECT * from read_parquet('%s') WHERE 1=0";
 
+    /**
+     * Creates a command to describe Parquet columns as a DBML table.
+     */
+    public Dbml() {
+    }
+
     @Override
     public Integer call() throws Exception {
 
@@ -85,6 +91,12 @@ public final class Dbml implements Callable<Integer> {
         return 0;
     }
 
+    /**
+     * Returns the default DBML table name for a Parquet file.
+     *
+     * @param file input Parquet file
+     * @return the file name without its directory or final extension
+     */
     static String baseName(final File file) {
         return Files.getNameWithoutExtension(file.toString());
     }

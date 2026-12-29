@@ -30,6 +30,12 @@ public final class About implements IVersionProvider {
 
 
     /**
+     * Creates the version provider for the command line using build metadata.
+     */
+    public About() {
+    }
+
+    /**
      * Return the artifact id.
      *
      * @return the artifact id

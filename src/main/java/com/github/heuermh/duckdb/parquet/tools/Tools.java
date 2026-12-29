@@ -54,6 +54,12 @@ public final class Tools {
     private List<String> ignored;
 
     /**
+     * Creates the root command for the DuckDB Parquet subcommands.
+     */
+    public Tools() {
+    }
+
+    /**
      * Main.
      *
      * @param args command line args

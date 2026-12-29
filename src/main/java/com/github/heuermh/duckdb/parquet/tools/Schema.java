@@ -50,6 +50,12 @@ public final class Schema implements Callable<Integer> {
     /** Schema SQL query. */
     private static final String SCHEMA_SQL = "SELECT * from parquet_schema('%s')";
 
+    /**
+     * Creates a command to print the schema stored in a Parquet file.
+     */
+    public Schema() {
+    }
+
     @Override
     public Integer call() throws Exception {
 

@@ -57,6 +57,12 @@ public final class Head implements Callable<Integer> {
     /** Head SQL query. */
     private static final String HEAD_SQL = "SELECT * from read_parquet('%s') LIMIT %d";
 
+    /**
+     * Creates a command to print the first records of a Parquet file as a JSON array.
+     */
+    public Head() {
+    }
+
     @Override
     public Integer call() throws Exception {
         // create JSON writer

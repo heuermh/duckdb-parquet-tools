@@ -51,6 +51,12 @@ public final class Convert implements Callable<Integer> {
     /** Copy SQL statement. */
     private static final String COPY_SQL = "COPY records TO '%s' (FORMAT 'PARQUET', CODEC '%s')";
 
+    /**
+     * Creates a command to rewrite a Parquet file with the selected compression codec.
+     */
+    public Convert() {
+    }
+
     @Override
     public Integer call() throws Exception {
 
