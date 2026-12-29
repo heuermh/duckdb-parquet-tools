@@ -53,6 +53,12 @@ public final class Ratios implements Callable<Integer> {
     /** Ratios SQL query. */
     private static final String RATIOS_SQL = "SELECT column_id, path_in_schema, type, sum(num_values) AS n, sum(total_uncompressed_size) AS uncompressed, sum(total_compressed_size) AS compressed, (uncompressed/compressed) AS ratio, ((1 - (compressed/uncompressed)) * 100.0) AS savings FROM m GROUP BY column_id, path_in_schema, type ORDER BY column_id ASC";
 
+    /**
+     * Creates a command to report compression ratios and space savings by column.
+     */
+    public Ratios() {
+    }
+
     @Override
     public Integer call() throws Exception {
 
